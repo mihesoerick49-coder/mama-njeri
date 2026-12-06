@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first java page</title>
+</head>
+<body>
+
+    <h1>Hello Javascript</h1>
+    <p>This is my first javascript web page.</p>
+
+     <h1> Welcome</h1>
+     <button onclick="alert('I enjoy learning javascript today')">
+     Click me
+    </button>
+
+<p>Internal Javascript start from here</p>
+<h1 id="message">Ready</h1>
+<button id="btnchange">Change the content</button>
+<script>
+const heading = document.getElementById('message');
+const button = document.getElementById('btnchange');
+
+button.addEventListener('click',function(){
+ heading.textContent = 'Internal Javascript changed this!'});//change the text to internal
+
+</script>
+</body>
+</html>
